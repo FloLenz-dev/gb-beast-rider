@@ -121,7 +121,7 @@ def text(s, cx, y, level=0):
 text('REITE DIE BESTIEN', 80, 29, 1)
 PRESS_ROW = 15                                       # tile row of PRESS START (the game blinks it)
 text('PRESS START', 80, PRESS_ROW * 8, 0)
-text('(C) 2026 RIK', 80, 17 * 8, 1)
+text('(C) 2026 FLO LENZ', 80, 17 * 8, 1)
 
 # ---- cut into tiles, share identical ones, merge similar ones down to the budget
 px = [[im.getpixel((x, y)) for x in range(W)] for y in range(H)]
